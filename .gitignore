@@ -1,0 +1,11 @@
+/vendor/
+.env
+node_modules/
+*.log
+.idea/
+.vscode/
+.DS_Store
+
+# Cache PHP
+*.cache
+*.tmp

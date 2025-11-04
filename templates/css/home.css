@@ -1,0 +1,39 @@
+.search-form {
+    max-width: 400px;
+    margin: 0 auto 20px;
+}
+
+.search-input {
+    border-radius: 20px 0 0 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 8px 15px;
+    font-size: 16px;
+}
+
+.search-btn {
+    border-radius: 0 20px 20px 0;
+    padding: 8px 15px;
+    font-size: 16px;
+}
+
+body {
+    background-color: #333;
+    color: #fff;
+}
+
+.container, .book-container {
+    background-color: #444;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #fff;
+}
+.pagination .page-link {
+    color: black !important;
+}
+.pagination .page-link:hover {
+    background-color: #555 !important; 
+}

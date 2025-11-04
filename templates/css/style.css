@@ -1,0 +1,341 @@
+/* Sidebar */
+body {
+    display: flex;
+}
+
+.sidebar {
+    height: 100vh;
+    background-color: #524b4b;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.3);
+    overflow-y: auto; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: 0.3s;
+}
+
+/* Scrollbar */
+.sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #444;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.sidebar a.active {
+    background-color: #937f25;
+    color: #fff;
+}
+
+.sidebar a.active i {
+    color: #fff;
+}
+
+.sidebar a:hover {
+    background-color: #555;
+    color: #007bff;
+}
+
+.sidebar a i {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.sidebar::-webkit-scrollbar {
+    height: 100%;
+}
+
+.sidebar p {
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/*Thể loại */
+.btn-category {
+    display: inline-block;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-right: 20px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+/* Hover button */
+.btn-category:hover {
+    background-color: #555;
+    color: #ffeb3d;
+}
+
+/* Active button */
+.btn-category.active {
+    background-color: #937f25;
+}
+
+
+/* Main content */
+.main-content {
+    margin-left: 300px;
+    padding: 20px;
+    height: 100vh;
+    width: 76%;
+    overflow-y: auto;
+    transition: margin-left 0.3s;
+    background-color: #333;
+}
+
+
+/* Cart */
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #ddd;
+}
+
+.table-light {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+/* Ảnh sản phẩm giỏ hàng */
+.table img {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+/* Button trong giỏ hàng */
+.btn-danger, .btn-success {
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-success {
+    background-color: #28a745;
+}
+
+/* Tổng tiền */
+.fs-5 {
+    font-size: 1.25rem;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #333333 !important;
+}
+
+.navbar-brand, .nav-link {
+    color: #fff !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #007bff;
+}
+
+.sidebar h4 {
+    color: #3399CC;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover, .btn-danger:hover {
+    opacity: 0.9;
+}
+
+/* Pagination */
+.pagination .page-link {
+    color: #fff !important;
+}
+
+.pagination .page-link:hover {
+    background-color: #444 !important;
+}
+
+/* Background cho container cart-list */
+.cart-container {
+    background-color: #e0e0e0;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Hình ảnh sách */
+.book-img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    margin: auto;
+    display: block;
+    border-radius: 10px;
+    background-color: #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease-in-out;
+}
+
+.book-img:hover {
+    transform: scale(1.1);
+}
+
+/* Placeholder nếu không có ảnh */
+.book-img.d-flex {
+    width: 100%;
+    height: 300px;
+    background-color: #999;
+    color: #fff;
+    font-weight: bold;
+    font-size: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Background các thẻ cart-card */
+.cart-card {
+    background-color: #f5f5f5;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.cart-card:hover {
+    transform: scale(1.05);
+}
+
+/* Bảng giỏ hàng */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Link */
+a {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* Tùy chỉnh bảng giỏ hàng */
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #ddd;
+}
+
+.table-light {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+/* Hình ảnh sản phẩm trong giỏ hàng */
+.table img {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+/* Nút xóa và thanh toán */
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border: none;
+}
+
+/* Tùy chỉnh tổng tiền */
+.fs-5 {
+    font-size: 1.25rem;
+    color: #333;
+}
+
+/* Căn chỉnh hình ảnh sách */
+.book-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+/* Thẻ sách */
+.book-card {
+    transition: transform 0.3s;
+    overflow: hidden;
+    text-align: center;
+    background: #000;
+}
+
+.book-card:hover {
+    transform: scale(1.05);
+}
+
+.book-card p {
+    margin: 5px;
+}
+
+/* Text ID sách */
+.book-card p strong {
+    font-weight: bold;
+    color: #ffeb3d;
+}
